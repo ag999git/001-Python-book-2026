@@ -5,6 +5,7 @@
 ## Chapter 1: Python Basics
 
 * [Overview](01-python-basics-1/README.md)
+* [Installing Python on Windows](01-python-basics-1/000-install-python.md)
 * [Comments, Identifiers, PEP 8 and Keywords](01-python-basics-1/001-python-basics.md)
 * [Installing and Using Jupyter Notebook](01-python-basics-1/002-jupyternb.md)
 * [Setting Up VS Code for Python (Part 1)](01-python-basics-1/003-vscode-1.md)
